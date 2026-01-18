@@ -15,7 +15,7 @@ const Navbar = () => {
 		setOpen(false);
 	};
 
-	// 🔒 Do not render navbar until auth state is known
+	
 	if (loading) {
 		return null;
 	}
@@ -24,19 +24,35 @@ const Navbar = () => {
 		<nav className="bg-white border-b shadow-sm">
 			<div className="max-w-7xl mx-auto px-4">
 				<div className="flex justify-between items-center h-16">
-					{/* LOGO */}
+					
 					<Link to="/" className="flex items-center space-x-3">
-						<img
-							src="https://raw.githubusercontent.com/CSEAnuragChandra/liftverse-frontend/refs/heads/main/src/assets/logo.png"
-							alt="FitPass Logo"
-							className="h-8 w-8 object-contain"
-						/>
+						
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							strokeWidth="2"
+							strokeLinecap="round"
+							strokeLinejoin="round"
+							className="lucide lucide-dumbbell h-12 w-12 text-purple-600"
+						>
+							<path d="m6.5 6.5 11 11" />
+							<path d="m21 21-1-1" />
+							<path d="m3 3 1 1" />
+							<path d="m18 22 4-4" />
+							<path d="m2 6 4-4" />
+							<path d="m3 10 7-7" />
+							<path d="m14 21 7-7" />
+						</svg>
+
+						
 						<span className="text-2xl font-bold text-gray-900">
 							LiftVerse
 						</span>
 					</Link>
 
-					{/* DESKTOP MENU */}
+					
 					<div className="hidden md:flex items-center gap-6">
 						<Link to="/gyms" className="hover:text-blue-600">
 							Gyms
