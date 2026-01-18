@@ -27,7 +27,7 @@ const Navbar = () => {
 					{/* LOGO */}
 					<Link to="/" className="flex items-center space-x-3">
 						<img
-							src="/src/assets/logo.png"
+							src="https://raw.githubusercontent.com/CSEAnuragChandra/liftverse-frontend/refs/heads/main/src/assets/logo.png"
 							alt="FitPass Logo"
 							className="h-8 w-8 object-contain"
 						/>
